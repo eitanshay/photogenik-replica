@@ -11,4 +11,4 @@ vibrato, legato, chords) and tells you the one thing to fix next.
 - `scripts/generate_project.rb` regenerates `Solo.xcodeproj` (`gem install xcodeproj`).
 
 Built and uploaded to TestFlight by the `solo-ios-testflight` workflow in the repo's `codemagic.yaml`.
-App Store Connect record: "solo ES-12", bundle `com.eitanshay.solo`.
+App Store Connect record: "solo ES-12" (Apple ID 6845747722), bundle `com.eitanshay.solo`, TestFlight internal group "Me" with automatic distribution.
